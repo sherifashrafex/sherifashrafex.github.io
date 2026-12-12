@@ -1,0 +1,8 @@
+[{
+        "relation": ["delegate_permission/common.handle_all_urls"],
+        "target": {
+                  "namespace": "android_app",
+                  "package_name": "com.sherifashrafex.pharmacyaccounts",
+                  "sha256_cert_fingerprints": ["89:78:B4:36:49:05:AA:99:9A:44:4C:8C:3D:44:17:BE:90:D8:DC:5A:08:93:AF:7F:F2:92:A4:72:8B:23:E6:1E"]
+        }
+}]
